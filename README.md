@@ -1,6 +1,6 @@
-# Deutsch Quest 🇩🇪
+# Mein Leben in Berlin 🇩🇪
 
-An interactive German-learning adventure for Bengali speakers: journey from Dhaka to Deutschland through 4 worlds — **A1 → A2 → B1 → B2** — with 52 lessons and Goethe-style boss exams.
+A German-learning life-simulation game for Bengali speakers. You have moved to Berlin and run **Café Rumanur** near the university: serve customers who order in German, earn euros, pay rent, upgrade your café, and unlock city places — WG home, supermarket, Bürgeramt (Anmeldung), doctor, university, job interview.
 
 ## Play
 
@@ -8,11 +8,11 @@ Open `index.html` in any modern browser, or play the GitHub Pages version. No bu
 
 ## Features
 
-- 240 words with articles (der/die/das), Bengali meanings and Bengali pronunciation
-- Mini-games: article sorting, sentence building, listening, dialogue role-play (Anmeldung, WG, doctor, supermarket, Minijob, university)
+- Story in 4 chapters, A1 → B2: first days → standing on your own feet → university life → dream job
+- 231 word cards with articles (der/die/das), Bengali meanings and Bengali pronunciation
 - 🔊 German pronunciation on every word and sentence (de-DE text-to-speech)
-- Pleasant synthesized alpine-folk background music with toggle
-- XP, streak, hearts, gems, spaced-repetition review, speed rounds, achievements
+- Grammar arrives as "life tools" in your diary when you need it
+- Pleasant synthesized background music with toggle
 - Offline Android APK download from inside the game page (zero permissions)
 
 Based on the author's own German study books: *Alltag & Studium in Deutschland* and *Complete German A1→A2→B1 Master Study Book*.
